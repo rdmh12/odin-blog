@@ -1,0 +1,9 @@
+{
+	"compilerOptions": {
+		"outDir": "./dist",
+		"module": "esnext",
+		"target": "esnext",
+		"moduleResolution": "bundler"
+	},
+	"include": ["src", "generated"]
+}
